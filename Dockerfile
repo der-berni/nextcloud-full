@@ -1,4 +1,4 @@
-FROM nextcloud:34.0-apache
+FROM nextcloud:35.0-apache
 
 ########################################
 #               Build                  #
